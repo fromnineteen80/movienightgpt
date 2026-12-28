@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "criteria": "Public daily mix: drama, history, war, political thrillers. Secondary action thrillers.",
   "row_titles": [
     "Recently Uploaded",
@@ -10,75 +10,42 @@
   ],
   "items": [
     {
-      "title": "Aakasamlo Oka Tara Full Movie Hindi Dubbed | Dulquer Salman | Satvika Veeraballi | Shruti Hassan |",
-      "year": "",
-      "director": "",
-      "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/zwdFe9jzBBc/maxresdefault.jpg",
-      "youtubeId": "zwdFe9jzBBc",
+      "title": "Avengers: Infinity War",
+      "year": "2018",
+      "director": "Joe Russo",
+      "leads": [
+        "Robert Downey Jr.",
+        "Chris Evans"
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "youtubeId": "oSBA_S5kxVA",
       "awards": []
     },
     {
-      "title": "Governor (2026) | Manoj Bajpayee, Adah Sharma | New Released Hindi Full Movie | Political Drama",
+      "title": "WORLD WAR 3 (2027–2028): EUROPE | Full Movie • Episodes 1–5",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/N1gH6b-FoB0/maxresdefault.jpg",
-      "youtubeId": "N1gH6b-FoB0",
+      "posterUrl": "https://i.ytimg.com/vi/PFaipjWjnAU/maxresdefault.jpg",
+      "youtubeId": "PFaipjWjnAU",
       "awards": []
     },
     {
-      "title": "THE CHIEF MINISTER (HD) | Mammootty | South Indian Hindi Dubbed Full Movie | Political Thriller",
+      "title": "Cowboy’s Journey From War to Love | Western Romance | Full Movie | Peace River",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/q6AXn8-XBOo/maxresdefault.jpg",
-      "youtubeId": "q6AXn8-XBOo",
+      "posterUrl": "https://i.ytimg.com/vi/hRJQCgT6mSU/maxresdefault.jpg",
+      "youtubeId": "hRJQCgT6mSU",
       "awards": []
     },
     {
-      "title": "Chakravyuh | Mahesh Babu | Hindi Full Movie 2026 | Political Action Drama | Power Justice & Betrayal",
+      "title": "【FULL MOVIE】They Bullied Fallen Soldiers' Families—Unaware the God of War Had Returned",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/YYFG-mQi27U/maxresdefault.jpg",
-      "youtubeId": "YYFG-mQi27U",
-      "awards": []
-    },
-    {
-      "title": "Jodhaa Akbar (2008) Full Movie I Historical Romance | Hrithik Roshan | Aishwarya Rai | HD",
-      "year": "",
-      "director": "",
-      "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/Gu_SwpkKWa0/maxresdefault.jpg",
-      "youtubeId": "Gu_SwpkKWa0",
-      "awards": []
-    },
-    {
-      "title": "The Lady of Heaven | Powerfull Action Drama Movie In English | Full HD",
-      "year": "",
-      "director": "",
-      "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/bc9q__VbYL4/maxresdefault.jpg",
-      "youtubeId": "bc9q__VbYL4",
-      "awards": []
-    },
-    {
-      "title": "Anna Karenina | Full Movie | Romantic Drama | Complete Mini Series",
-      "year": "",
-      "director": "",
-      "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/acFldAIYz-M/maxresdefault.jpg",
-      "youtubeId": "acFldAIYz-M",
-      "awards": []
-    },
-    {
-      "title": "【FULL MOVIE】Love and Loyalty | Loyal Love of a Ruthless General | Li Fei | 授她以柄",
-      "year": "",
-      "director": "",
-      "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/A41bIx5b3f8/maxresdefault.jpg",
-      "youtubeId": "A41bIx5b3f8",
+      "posterUrl": "https://i.ytimg.com/vi/bLmv7vgBAhY/maxresdefault.jpg",
+      "youtubeId": "bLmv7vgBAhY",
       "awards": []
     },
     {
@@ -91,6 +58,33 @@
       "awards": []
     },
     {
+      "title": "MASTERMIND - Hindi Dubbed Full Movie | Nivin Pauly, Unni Mukundan | Action Romantic Movie",
+      "year": "",
+      "director": "",
+      "leads": [],
+      "posterUrl": "https://i.ytimg.com/vi/7-Cstc7fgPg/maxresdefault.jpg",
+      "youtubeId": "7-Cstc7fgPg",
+      "awards": []
+    },
+    {
+      "title": "Sasanasabha (2023) New Released Hindi Dubbed Movie | Indra Sena, Aishwarya | Powerful Action Movie",
+      "year": "",
+      "director": "",
+      "leads": [],
+      "posterUrl": "https://i.ytimg.com/vi/ndJFCZI1Y90/maxresdefault.jpg",
+      "youtubeId": "ndJFCZI1Y90",
+      "awards": []
+    },
+    {
+      "title": "MENTAL 3 - Hindi Dubbed Full Movie | Vijay Sethupathi, Lakshmi Menon | Action Thriller Movie",
+      "year": "",
+      "director": "",
+      "leads": [],
+      "posterUrl": "https://i.ytimg.com/vi/ecbk_ZU236w/maxresdefault.jpg",
+      "youtubeId": "ecbk_ZU236w",
+      "awards": []
+    },
+    {
       "title": "Someone Hacked the NSA... Now a Deadly Spy Conspiracy Unfolds | Tentacle 8 | Spy Thriller",
       "year": "",
       "director": "",
@@ -100,93 +94,102 @@
       "awards": []
     },
     {
-      "title": "A Deadly Conspiracy Threatens the Nation | Denzel Washington | Full Action Thriller Movie",
+      "title": "THE CONSPIRACY THEORY OF EVERYTHING | Full Movie",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/QQNeHRwviZc/maxresdefault.jpg",
-      "youtubeId": "QQNeHRwviZc",
+      "posterUrl": "https://i.ytimg.com/vi/oOReBkMrTew/maxresdefault.jpg",
+      "youtubeId": "oOReBkMrTew",
       "awards": []
     },
     {
-      "title": "A tragic accident pulls this agent into a dangerous conspiracy | Full Movie",
+      "title": "This Is Not Just a Movie — It’s a Warning to Humanity | THE COMPLEX | Full Movie",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/ot-FVbBoXPo/maxresdefault.jpg",
-      "youtubeId": "ot-FVbBoXPo",
+      "posterUrl": "https://i.ytimg.com/vi/WUYUpxJKnDM/maxresdefault.jpg",
+      "youtubeId": "WUYUpxJKnDM",
       "awards": []
     },
     {
-      "title": "Path to War | Michael Gambon, Alec Baldwin & Donald Sutherland | Vietnam War Drama | Full Movie HD",
+      "title": "The CIA Agent Discovered A Secret Conspiracy… And Walked Straight Into A Deadly Trap! | ACTION in 4K",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/pBGjfrYvAak/maxresdefault.jpg",
-      "youtubeId": "pBGjfrYvAak",
+      "posterUrl": "https://i.ytimg.com/vi/QrN-nkSLXx0/maxresdefault.jpg",
+      "youtubeId": "QrN-nkSLXx0",
       "awards": []
     },
     {
-      "title": "The Vietnam War | Full Episode 1 | Déjà Vu (1858-1961) | PBS",
+      "title": "31 North 62 East | Spy Action Thriller | Watch Full Movie | Thriller Movie | Spy Thriller | HD🚨",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/L1D7At5QkGs/maxresdefault.jpg",
-      "youtubeId": "L1D7At5QkGs",
+      "posterUrl": "https://i.ytimg.com/vi/RxrhczqUCRk/maxresdefault.jpg",
+      "youtubeId": "RxrhczqUCRk",
       "awards": []
     },
     {
-      "title": "Under Heavy (Full Movie) Action War Drama",
+      "title": "Phantom Below | FULL MOVIE | Military Thriller | Action Drama | Adrian Paul",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/sglt5w479U0/maxresdefault.jpg",
-      "youtubeId": "sglt5w479U0",
+      "posterUrl": "https://i.ytimg.com/vi/slw4UYSEtP8/maxresdefault.jpg",
+      "youtubeId": "slw4UYSEtP8",
       "awards": []
     },
     {
-      "title": "84 Charlie MoPic | Full Drama War Movie - Jonathan Emerson, Nicholas Cascone",
+      "title": "WOUNDED | Full Action Thriller Movie | Mädchen Amick, Graham Greene, Adrian Pasdar",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/JZl69TyPiK4/maxresdefault.jpg",
-      "youtubeId": "JZl69TyPiK4",
+      "posterUrl": "https://i.ytimg.com/vi/B0yDySwOBWU/maxresdefault.jpg",
+      "youtubeId": "B0yDySwOBWU",
       "awards": []
     },
     {
-      "title": "A POWERFUL HISTORICAL DRAMA! 📜 | Robert De Niro & Kathy Bates | Full Movie",
+      "title": "The Patrol (2013) | FULL WAR ACTION MOVIE | THE ACTION ZONE",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/c5iAMLHz3Bg/maxresdefault.jpg",
-      "youtubeId": "c5iAMLHz3Bg",
+      "posterUrl": "https://i.ytimg.com/vi/82UMGb73vuk/maxresdefault.jpg",
+      "youtubeId": "82UMGb73vuk",
       "awards": []
     },
     {
-      "title": "The House of Amun | Tutankhamun’s Reign | Full Movie (2026)",
+      "title": "Black Mother 2026 | Drama Thriller | Based on A True Story | Full Movie",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/u9-f2ftfJRc/maxresdefault.jpg",
-      "youtubeId": "u9-f2ftfJRc",
+      "posterUrl": "https://i.ytimg.com/vi/3e8ShkVJICM/maxresdefault.jpg",
+      "youtubeId": "3e8ShkVJICM",
       "awards": []
     },
     {
-      "title": "The Virgin Queen FULL MOVIE | Anne-Marie Duff & Tom Hardy | Drama Movies | Girls Night In Movies",
+      "title": "😮 Once You Start Watching This Movie, You Won’t Be Able to Stop! Based on True Events",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/JwxGMBzg2Zk/maxresdefault.jpg",
-      "youtubeId": "JwxGMBzg2Zk",
+      "posterUrl": "https://i.ytimg.com/vi/lehhwuOu9AU/maxresdefault.jpg",
+      "youtubeId": "lehhwuOu9AU",
       "awards": []
     },
     {
-      "title": "The Delivered (2019) | Historical Drama | Free Movie",
+      "title": "A TRUE STORY Movie That Will Stay With You Forever | Based On True Story 2026 | Drama Thriller Movie",
       "year": "",
       "director": "",
       "leads": [],
-      "posterUrl": "https://i.ytimg.com/vi/pEWYtPa4yCs/maxresdefault.jpg",
-      "youtubeId": "pEWYtPa4yCs",
+      "posterUrl": "https://i.ytimg.com/vi/wsPLT3FkZmY/maxresdefault.jpg",
+      "youtubeId": "wsPLT3FkZmY",
+      "awards": []
+    },
+    {
+      "title": "BASED on a TRUE EVENTS | A High School Nightmare 2026 | Drama Thriller | Full Movie",
+      "year": "",
+      "director": "",
+      "leads": [],
+      "posterUrl": "https://i.ytimg.com/vi/1PyUozameJ8/maxresdefault.jpg",
+      "youtubeId": "1PyUozameJ8",
       "awards": []
     }
   ]
